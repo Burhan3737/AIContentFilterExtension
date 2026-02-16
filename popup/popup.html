@@ -1,0 +1,37 @@
+﻿<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AI Content Filter</title>
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <main class="popup">
+      <h1>AI Content Filter</h1>
+
+      <label class="row switch-row" for="enabledToggle">
+        <span>Enable filtering</span>
+        <input id="enabledToggle" type="checkbox" />
+      </label>
+
+      <label class="row" for="modeSelect">
+        <span>Filter mode</span>
+        <select id="modeSelect">
+          <option value="blur">Blur</option>
+          <option value="hide">Hide</option>
+          <option value="warn">Warn</option>
+        </select>
+      </label>
+
+      <label class="row" for="sensitivityRange">
+        <span>Sensitivity</span>
+        <input id="sensitivityRange" type="range" min="0" max="100" step="1" />
+      </label>
+
+      <p id="sensitivityValue" class="help"></p>
+    </main>
+
+    <script src="popup.js"></script>
+  </body>
+</html>

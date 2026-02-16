@@ -1,0 +1,35 @@
+﻿/* Core visual states for filtered content. */
+.ai-filter-blur {
+  filter: blur(8px) saturate(0.75);
+}
+
+.ai-filter-hide {
+  display: none !important;
+}
+
+.ai-filter-warn {
+  position: relative;
+  outline: 2px dashed #c2810a;
+  background: linear-gradient(
+    0deg,
+    rgba(255, 230, 165, 0.25),
+    rgba(255, 230, 165, 0.25)
+  );
+}
+
+.ai-filter-warn::before {
+  content: "AI-likely content";
+  position: absolute;
+  top: 0;
+  right: 0;
+  z-index: 2147483647;
+  background: #c2810a;
+  color: #111;
+  font-size: 11px;
+  font-family: "Segoe UI", Tahoma, sans-serif;
+  line-height: 1;
+  font-weight: 700;
+  letter-spacing: 0.2px;
+  padding: 4px 6px;
+  border-bottom-left-radius: 6px;
+}
